@@ -1,1 +1,2 @@
 Log initialized
+Log: application started
