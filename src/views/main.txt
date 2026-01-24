@@ -1,2 +1,0 @@
-Main view placeholder
-Add header and footer

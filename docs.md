@@ -1,3 +1,0 @@
-Project documentation
-Setup instructions
-Deployment instructions

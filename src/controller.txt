@@ -1,3 +1,0 @@
-Initial controller stub
-TODO: implement CRUD
-Refactor: remove placeholder text

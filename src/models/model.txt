@@ -1,2 +1,0 @@
-Model placeholder
-Fields: id, name, createdAt
